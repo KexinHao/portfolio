@@ -160,9 +160,9 @@ figcaption{
   /* background-color:#c9c9c9; */
 }
 
-.text-section > div > div:hover:has(a) {
+.text-section > div > div:not(.div6):hover:has(a) {
   cursor: pointer;
-  border-style:inset;
+  border-style: inset;
 }
 
 .text > .text-section > .row-typeA {

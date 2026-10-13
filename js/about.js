@@ -8,7 +8,7 @@ function showChinese() {
   document.querySelector('.chinese').style.display = 'block';
 }
 
-document.querySelectorAll('.div1, .div2, .div3, .div4, .div5, .div6').forEach(function(div) {
+document.querySelectorAll('.div1, .div2, .div3, .div4, .div5').forEach(function(div) {
   div.addEventListener('click', function(event) {
     // Don't interfere if user clicked directly on a link
     if (event.target.tagName.toLowerCase() === 'a') return;
